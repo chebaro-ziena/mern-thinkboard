@@ -45,3 +45,4 @@ connectDB().then(() => {
     console.log("Server started on PORT:", PORT);
   });
 });
+console.log("MONGO_URI:", process.env.MONGO_URL);
